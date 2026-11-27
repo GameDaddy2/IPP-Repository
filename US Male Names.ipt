@@ -1,6 +1,0 @@
-use: nbos/names/USNames.ipt
-
-Header:Random U.S. male names derived from the 1990 U.S. Census.
-
-Table: USMale
-[@USFullNameMale]
